@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="true" brightnessControl="true" contrastControl="true" saturationControl="true" blurControl="true" zoomToFit="true" />
+  
+  <RectangleLabels name="label" toName="image">
+    <!-- Player Information -->
+    <Label value="player_name" background="#FF0000"/>
+    <Label value="team" background="#00FF00"/>
+    <Label value="position" background="#0000FF"/>
+    
+    <!-- Main Statistics -->
+    <Label value="pts" background="#FFFF00"/>
+    <Label value="reb" background="#FF00FF"/>
+    <Label value="ast" background="#00FFFF"/>
+    <Label value="stl" background="#FF8000"/>
+    <Label value="blk" background="#8000FF"/>
+    <Label value="to" background="#0080FF"/>
+    
+    <!-- Field Goal Statistics -->
+    <Label value="fgm" background="#FF0080"/>
+    <Label value="fga" background="#80FF00"/>
+    <Label value="fg_pct" background="#008080"/>
+    
+    <!-- Three Point Statistics -->
+    <Label value="3pm" background="#FF8080"/>
+    <Label value="3pa" background="#80FF80"/>
+    <Label value="3p_pct" background="#8080FF"/>
+    
+    <!-- Free Throw Statistics -->
+    <Label value="ftm" background="#FFFF80"/>
+    <Label value="fta" background="#80FFFF"/>
+    <Label value="ft_pct" background="#FF80FF"/>
+    
+    <!-- Additional Statistics -->
+    <Label value="min" background="#808080"/>
+    <Label value="plus_minus" background="#400000"/>
+    <Label value="fouls" background="#004000"/>
+    <Label value="off_reb" background="#000040"/>
+    <Label value="def_reb" background="#404000"/>
+    <Label value="tot_reb" background="#004040"/>
+    <Label value="assists" background="#400040"/>
+    <Label value="steals" background="#804000"/>
+    <Label value="blocks" background="#408000"/>
+    <Label value="turnovers" background="#004080"/>
+    <Label value="personal_fouls" background="#800040"/>
+    <Label value="technical_fouls" background="#408080"/>
+    <Label value="ejections" background="#804080"/>
+  </RectangleLabels>
+</View> 
